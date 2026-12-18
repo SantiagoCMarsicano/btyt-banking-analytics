@@ -9,7 +9,7 @@
   <strong>Español</strong> · <a href="README_EN.md">Versión en inglés</a>
 </p>
 
-# BTYT Banking Analytics
+# BTYT 
 
 **Proyecto integral de analítica bancaria basado en un banco comercial uruguayo ficticio.**
 
