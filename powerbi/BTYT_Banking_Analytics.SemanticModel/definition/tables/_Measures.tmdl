@@ -1891,7 +1891,7 @@ table _Measures
 			        LastValue = 0,
 			        "Atención: en " & LOWER(FORMAT(LastMonth, "mmmm \d\e yyyy", "es-UY"))
 			            & ", el último mes observado, la pérdida de crédito es exactamente 0. "
-			            & "Probablemente es un efecto del fin del período (ningún préstamo llega a castigarse ese mes) "
+			            & "Es un efecto del fin del período simulado "
 			            & "y no una mejora real: el resultado neto de ese mes está sobrestimado."
 			    )
 		displayFolder: Resumen Ejecutivo\Textos
