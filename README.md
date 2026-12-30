@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/btyt_logo_dark.png">
-    <img src="docs/assets/btyt_logo_light.png" alt="BTYT · Banco del Uruguay" width="460">
+    <img src="docs/assets/btyt_logo_light.png" alt="BTYT · Banco Oriental" width="460">
   </picture>
 </p>
 
